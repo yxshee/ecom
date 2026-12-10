@@ -2,7 +2,10 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
-    domains: ["res.cloudinary.com", "www.w3.org"],
+    remotePatterns: [
+      { hostname: "res.cloudinary.com" },
+      { hostname: "www.w3.org" },
+    ],
   },
 };
 
